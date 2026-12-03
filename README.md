@@ -1,5 +1,7 @@
 <h1 align="center">dehghan82</h1>
-<p align="center"><strong>Frontend development · React &amp; TypeScript</strong></p>
+<p align="center"><strong>Full Stack Engineer at Dana</strong></p>
+
+I graduated from Iran University of Science and Technology (IUST) with a degree in Computer Engineering. I’m currently pursuing a master’s in Information Technology with a focus on digital transformation. My experience also includes algorithmic trading.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,ts,redux,vite,tailwind,js&amp;theme=dark" alt="React, TypeScript, Redux, Vite, Tailwind CSS and JavaScript" />
